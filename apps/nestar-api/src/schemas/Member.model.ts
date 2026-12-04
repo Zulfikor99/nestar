@@ -77,6 +77,10 @@ const MemberSchema = new Schema(
 			type: Number,
 			default: 0,
 		},
+		memberLikes: {
+			type: Number,
+			default: 0,
+		},
 		memberViews: {
 			type: Number,
 			default: 0,
