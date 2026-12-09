@@ -18,7 +18,6 @@ export class MemberService {
 
 		try {
 			const result = await this.memberModel.create(input);
-			// TODO:Authentication via Tokens
 			result.accessToken = await this.authService.createToken(result);
 			return result;
 		} catch (err) {
@@ -53,5 +52,13 @@ export class MemberService {
 
 	public async getMember(): Promise<string> {
 		return 'getMember executed!';
+	}
+
+	public async getAllMembersByAdmin(): Promise<string> {
+		return 'getAllMembersByAdmin executed!';
+	}
+
+	public async updateMemberByAdmin(): Promise<string> {
+		return 'updateMemberByAdmin executed!';
 	}
 }
