@@ -5,6 +5,8 @@ import CommentSchema from '../../schemas/Comment.model';
 import { MemberModule } from '../member/member.module';
 import { PropertyModule } from '../property/property.module';
 import { BoardArticleModule } from '../board-article/board-article.module';
+import { CommentResolver } from './comment.resolver';
+import { CommentService } from './comment.service';
 
 @Module({
 	imports: [
@@ -19,5 +21,7 @@ import { BoardArticleModule } from '../board-article/board-article.module';
 		PropertyModule,
 		BoardArticleModule,
 	],
+	providers: [CommentResolver, CommentService],
+	exports: [CommentService],
 })
 export class CommentsModule {}
