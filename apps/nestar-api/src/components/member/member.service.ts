@@ -91,7 +91,7 @@ export class MemberService {
 			if (newView) {
 				// increase memberViews
 				await this.memberModel.findOneAndUpdate(search, { $inc: { memberViews: 1 } }, { new: true }).exec();
-				// targetMember.memberViews++;
+				targetMember.memberViews++;
 			}
 		}
 		//meLiked
