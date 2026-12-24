@@ -9,6 +9,7 @@ import { ObjectId } from 'bson';
 import { Properties } from '../../libs/dto/property/property';
 import { OrdinaryInquiry } from '../../libs/dto/property/property.input';
 import { LikeGroup } from '../../libs/enums/like.enum';
+import { lookupFavorite } from '../../libs/config';
 
 @Injectable()
 export class LikeService {
